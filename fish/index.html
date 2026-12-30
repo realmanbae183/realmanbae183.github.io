@@ -2,6 +2,9 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- 허락한 곳의 코드와 파일만 불러온다. 외부 서버를 새로 붙이면 아래 connect-src 등에 그 주소를 더한다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>내 물고기 도감</title>
 <link rel="canonical" href="https://realmanbae183.github.io/fish/"><meta property="og:type" content="website"><meta property="og:title" content="내 물고기 도감"><meta property="og:description" content="내가 잡은 물고기가 사는, 나만의 바다"><meta property="og:url" content="https://realmanbae183.github.io/fish/"><meta property="og:image" content="https://realmanbae183.github.io/img/share/fish.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">

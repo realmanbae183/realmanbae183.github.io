@@ -2,17 +2,15 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
+<!-- 허락한 곳의 코드와 파일만 불러온다. 외부 서버를 새로 붙이면 아래 connect-src 등에 그 주소를 더한다 -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' https://cdn.jsdelivr.net; img-src 'self' data: blob:; media-src 'self' data: blob:; connect-src 'self' data: blob:; worker-src 'self' blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <title>전역거북</title>
 <link rel="canonical" href="https://realmanbae183.github.io/turtle/"><meta property="og:type" content="website"><meta property="og:title" content="전역거북"><meta property="og:description" content="전역부터 결혼까지, 한 걸음씩"><meta property="og:url" content="https://realmanbae183.github.io/turtle/"><meta property="og:image" content="https://realmanbae183.github.io/img/share/turtle.jpg"><meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#b9e2f4" media="(prefers-color-scheme:light)">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<script>
-/* 자동: 휴대폰과 태블릿(손가락, 기기 이름, 좁은 화면 중 하나)만 어두운 설정을 따라 밤 화면. 내 정보에서 직접 고르면 그대로 따른다 */
-{ const r = document.documentElement, fit = () => r.classList.toggle("phone", matchMedia("(pointer:coarse),(any-pointer:coarse) and (hover:none),(max-width:600px)").matches || /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent));
-  fit(); addEventListener("resize", fit);
-  try { r.dataset.look = localStorage.getItem("jeonyeok-turtle-look") || "auto"; } catch { r.dataset.look = "auto"; } }
-</script>
+<script src="look.js"></script>
 <link rel="stylesheet" href="app.css">
 </head>
 <body>
